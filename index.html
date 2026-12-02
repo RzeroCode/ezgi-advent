@@ -178,32 +178,32 @@
 const NOTES = [
   ["🎄", "Day one, Ezgi! I couldn't wait until December, so your Christmas starts today."],
   ["☕", "Coupon: one breakfast in bed, made by me. Redeem any morning you like."],
-  ["🧣", "Ezgi, you make even the coldest days feel warm."],
+  ["🍵", "Today I'm making you your favourite warm drink, exactly the way you like it."],
   ["🎬", "Tonight: Christmas movie of your choice, and I won't complain once."],
-  ["🍪", "Let's bake cookies together this week. You decorate, I eat."],
-  ["💌", "I still get butterflies when your name pops up on my phone."],
-  ["🌲", "Coupon: we go pick out (or decorate) a tree together."],
-  ["🫶", "Thank you for being so patient with me, Ezgi. I notice it every time."],
-  ["🍫", "Go check your bag or coat pocket. Something sweet might be hiding there."],
-  ["🌟", "Three things I love about you: your laugh, your kindness, and the way you look at me."],
-  ["🛁", "Coupon: one cosy evening, candles, blankets and zero chores for you."],
-  ["🎶", "Our song is playing in my head right now. Go play it too."],
-  ["❄️", "If it snows, I owe you a snowball fight. If it doesn't, a hot chocolate date."],
-  ["📸", "Let's take a silly Christmas photo together today."],
-  ["🤗", "Coupon: unlimited hugs. Valid forever, no expiry date."],
-  ["🍝", "Dinner tonight is on me. You pick the place."],
-  ["🌙", "Every night I'm grateful that you're mine, Ezgi."],
-  ["🎁", "Ten more doors! Tell me your top three wishes and I'll see what Santa can do."],
-  ["💃", "Coupon: one kitchen dance party. I'll even let you lead."],
-  ["🦌", "You're my favourite part of every season, but especially this one."],
-  ["🧦", "Matching socks incoming. No, you can't say no."],
-  ["✨", "Remember our first date? I'd choose you again, every single time."],
-  ["🕯️", "Coupon: a long walk to see the Christmas lights, hand in hand."],
-  ["🍷", "Coupon: a fancy date night. Dress up, I'll plan everything."],
-  ["📝", "Ezgi, I'm proud of you. For everything you do, even the things nobody sees."],
-  ["🎅", "Christmas Eve Eve! Get ready, the best is coming."],
-  ["❤️", "Merry Christmas Eve, Ezgi. You are my favourite gift, every year."],
-  ["🎄", "Merry Christmas, Ezgi! Seni çok seviyorum. ❤️"]
+  ["💆", "Tonight you get a slow, 10-minute back massage from me. No rushing."],
+  ["💌", "I'm writing you a little love note today and hiding it where you'll find it."],
+  ["🍿", "Movie night tonight: you pick the film, I bring the blanket and all the snacks."],
+  ["🎶", "I'm making you a playlist of songs that remind me of you. It's coming today."],
+  ["🍫", "I'm bringing you your favourite chocolate today. Maybe two."],
+  ["🍪", "We're baking Christmas cookies together. You decorate, I do the dishes."],
+  ["🧹", "Today I'll do one chore you don't feel like doing. Just tell me which one."],
+  ["🤗", "Unlimited hugs today. Ask whenever you want and I'll come running."],
+  ["☃️", "Let's go out for a hot chocolate or a salep today, my treat."],
+  ["🎄", "We're making a Christmas ornament together, one that is only ours."],
+  ["🗓️", "A big one! I'm planning a whole date day for us this weekend. You don't plan anything, just say yes."],
+  ["🥞", "Breakfast in bed this morning, made by me with love (and maybe pancakes)."],
+  ["📸", "Today we take a silly Christmas photo together, and I promise to actually smile."],
+  ["✨", "Tonight I'm taking you on a walk to see the Christmas lights, hand in hand."],
+  ["🍝", "I'm cooking dinner for you tonight. You choose the menu, I'll do my very best."],
+  ["💐", "Flowers are coming your way today, just because."],
+  ["💃", "Pick any song and I'll dance with you in the kitchen to it. Yes, really."],
+  ["🛁", "I'm setting up a cosy spa evening for you: candles, a face mask and your favourite tea."],
+  ["🚗", "Big surprise: I'm taking you on a little day trip. I'll tell you where on the way."],
+  ["📝", "I'm writing down ten things I love about you and reading them to you tonight."],
+  ["🧦", "Matching Christmas socks are coming your way today. No, you can't say no."],
+  ["🎁", "Tonight we wrap presents together with hot chocolate and Christmas music."],
+  ["🕯️", "Christmas Eve: I'm making us a candlelit dinner for two, just you and me."],
+  ["❤️", "Merry Christmas, Ezgi! Today you get your real present from me and a whole day of being spoiled. Seni çok seviyorum."]
 ];
 
 const START = new Date(2026, 10, 28); // 28 November 2026 = door 1
@@ -324,56 +324,104 @@ render();
 setTimeout(() => grid.classList.remove("intro"), 1800);
 setInterval(render, 60 * 1000); // unlock the next door at midnight without reloading
 
-/* Soft music box: Silent Night and Jingle Bells (public domain), synthesised quietly */
+/* Soft piano: Jingle Bells and Silent Night (public domain tunes), real piano samples, played quietly */
 (() => {
-  const SILENT = [[67,1.5],[69,.5],[67,1],[64,3],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[71,3],[72,2],[72,1],[67,3],
-    [69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],
-    [74,2],[74,1],[77,1.5],[74,.5],[71,1],[72,3],[76,3],[72,1],[67,1],[64,1],[67,1.5],[65,.5],[62,1],[60,6]];
-  const JB = [[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,4]];
-  const JINGLE = [...JB,[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[64,1],[62,1],[62,1],[64,1],[62,2],[67,2],
-    ...JB,[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[67,1],[67,1],[65,1],[62,1],[60,4]];
-  const SONGS = [{ beat: .46, notes: SILENT }, { beat: .3, notes: JINGLE }];
-  const VOLUME = 0.06; // keep it soft
+  const VOLUME = 0.14; // keep it soft
   const PREF = "ezgi-music";
+  const SAMPLE_DIR = "samples/";
+  const SAMPLES = { 42:"Fs2", 45:"A2", 48:"C3", 51:"Ds3", 54:"Fs3", 57:"A3", 60:"C4", 63:"Ds4", 66:"Fs4", 69:"A4", 72:"C5", 75:"Ds5", 78:"Fs5", 81:"A5", 84:"C6", 87:"Ds6", 90:"Fs6" };
+
+  // Build a song as a list of [beat, midi, velocity, lengthInBeats]
+  function build(melody, chords, bpb, pattern, shift) {
+    const ev = []; let t = 0;
+    for (const [m, b] of melody) { if (m) ev.push([t, m + shift, .8, b]); t += b; }
+    chords.forEach((c, bar) => pattern(c).forEach(([off, notes, v]) => notes.forEach(n => ev.push([bar * bpb + off, n, v, 1]))));
+    return { events: ev.sort((x, y) => x[0] - y[0]), length: t };
+  }
+  const CH = { C:{b:48,f:43,tri:[52,55,60]}, F:{b:41,f:48,tri:[53,57,60]}, D7:{b:38,f:45,tri:[54,57,60]}, G7:{b:43,f:38,tri:[53,55,59]} };
+  // Cute "oom-pah" left hand for Jingle Bells (4/4)
+  const oompah = c => [[0,[CH[c].b],.42],[1,CH[c].tri,.22],[2,[CH[c].f],.36],[3,CH[c].tri,.22]];
+  // Gentle rolling left hand for Silent Night (3/4)
+  const SN = { C:[48,55,64], F:[41,48,57], G7:[43,50,53] };
+  const roll = c => [[0,[SN[c][0]],.38],[1,[SN[c][1]],.24],[2,[SN[c][2]],.22]];
+
+  const JB = [[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,4]];
+  const JINGLE = build([...JB,[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[64,1],[62,1],[62,1],[64,1],[62,2],[67,2],
+    ...JB,[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[67,1],[67,1],[65,1],[62,1],[60,4]],
+    ["C","C","C","C","F","C","D7","G7","C","C","C","C","F","C","G7","C"], 4, oompah, 12);
+  const SILENT = build([[67,1.5],[69,.5],[67,1],[64,3],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[71,3],[72,2],[72,1],[67,3],
+    [69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],
+    [74,2],[74,1],[77,1.5],[74,.5],[71,1],[72,3],[76,3],[72,1],[67,1],[64,1],[67,1.5],[65,.5],[62,1],[60,6]],
+    ["C","C","C","C","G7","G7","C","C","F","F","C","C","F","F","C","C","G7","G7","C","C","C","G7","C","C"], 3, roll, 0);
+  const SONGS = [{ beat: .36, ...JINGLE }, { beat: .52, ...SILENT }];
+
   const btn = document.getElementById("music"), label = document.getElementById("music-label");
-  let ctx, master, timer, playing = false, song = 0, idx = 0, next = 0;
+  let ctx, master, timer, playing = false, song = 0, idx = 0, songStart = 0, buffers = null, loading = null;
 
   function init() {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return false;
     ctx = new AC();
     master = ctx.createGain(); master.gain.value = VOLUME;
-    const lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 2400;
-    const delay = ctx.createDelay(); delay.delayTime.value = .27;
-    const fb = ctx.createGain(); fb.gain.value = .22;
-    master.connect(lp); lp.connect(ctx.destination);
-    lp.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(ctx.destination);
-    next = ctx.currentTime + .15;
+    const delay = ctx.createDelay(); delay.delayTime.value = .21;
+    const fb = ctx.createGain(); fb.gain.value = .18;
+    const wet = ctx.createGain(); wet.gain.value = .22;
+    master.connect(ctx.destination);
+    master.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(ctx.destination);
     return true;
   }
-  function tone(midi, t, dur) {
-    const f = 440 * Math.pow(2, (midi - 69) / 12), len = Math.max(.7, dur * 1.7);
-    [[1, 1], [2, .22], [3, .07]].forEach(([m, amp]) => {
-      const o = ctx.createOscillator(), g = ctx.createGain();
-      o.type = "sine"; o.frequency.value = f * m;
-      g.gain.setValueAtTime(0, t);
-      g.gain.linearRampToValueAtTime(amp, t + .012);
-      g.gain.exponentialRampToValueAtTime(.0001, t + len);
-      o.connect(g); g.connect(master); o.start(t); o.stop(t + len + .05);
-    });
+  function loadSamples() {
+    if (loading) return loading;
+    loading = Promise.all(Object.entries(SAMPLES).map(([midi, name]) =>
+      fetch(SAMPLE_DIR + name + ".mp3").then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); })
+        .then(ab => new Promise((ok, no) => ctx.decodeAudioData(ab, ok, no)))
+        .then(buf => [Number(midi), buf])))
+      .then(list => { buffers = new Map(list); })
+      .catch(() => { buffers = new Map(); }); // fall back to a soft synth bell
+    return loading;
+  }
+  function play(midi, t, vel, dur) {
+    const g = ctx.createGain();
+    g.connect(master);
+    if (buffers && buffers.size) {
+      let best = 60, d = 99;
+      for (const k of buffers.keys()) if (Math.abs(k - midi) < d) { d = Math.abs(k - midi); best = k; }
+      const src = ctx.createBufferSource();
+      src.buffer = buffers.get(best);
+      src.playbackRate.value = Math.pow(2, (midi - best) / 12);
+      const end = t + Math.max(dur, .5) + .9;
+      g.gain.setValueAtTime(vel, t);
+      g.gain.setValueAtTime(vel, end - .9);
+      g.gain.exponentialRampToValueAtTime(.0001, end);
+      src.connect(g); src.start(t); src.stop(end + .05);
+    } else {
+      const o = ctx.createOscillator(), len = Math.max(.7, dur * 1.5);
+      o.type = "sine"; o.frequency.value = 440 * Math.pow(2, (midi - 69) / 12);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vel * .4, t + .01); g.gain.exponentialRampToValueAtTime(.0001, t + len);
+      o.connect(g); o.start(t); o.stop(t + len + .05);
+    }
   }
   function tick() {
-    while (next < ctx.currentTime + .5) {
-      const s = SONGS[song], [m, b] = s.notes[idx];
-      if (m) tone(m, next, b * s.beat);
-      next += b * s.beat;
-      if (++idx >= s.notes.length) { idx = 0; song = (song + 1) % SONGS.length; next += 2; }
+    const s = SONGS[song];
+    while (true) {
+      if (idx >= s.events.length) {
+        if (ctx.currentTime + .6 < songStart + s.length * s.beat) return;
+        songStart += s.length * s.beat + 2.2; idx = 0; song = (song + 1) % SONGS.length; return;
+      }
+      const [b, m, v, l] = s.events[idx], t = songStart + b * s.beat;
+      if (t > ctx.currentTime + .6) return;
+      play(m, t, v, l * s.beat); idx++;
     }
   }
   function show() { btn.classList.toggle("on", playing); btn.setAttribute("aria-pressed", playing); label.textContent = playing ? "Music: on" : "Music: off"; }
   function start() {
     if (!ctx && !init()) return;
-    ctx.resume(); playing = true; clearInterval(timer); timer = setInterval(tick, 120); tick(); show();
+    playing = true; show(); ctx.resume();
+    loadSamples().then(() => {
+      if (!playing) return;
+      if (!songStart) songStart = ctx.currentTime + .2;
+      clearInterval(timer); timer = setInterval(tick, 100); tick();
+    });
   }
   function stop() { playing = false; clearInterval(timer); if (ctx) ctx.suspend(); show(); }
   function getPref() { try { return localStorage.getItem(PREF); } catch { return null; } }
